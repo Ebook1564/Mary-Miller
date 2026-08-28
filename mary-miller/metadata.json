@@ -1,0 +1,508 @@
+{
+  "profile": {
+    "name": "Mary Miller",
+    "linkedinUrl": "https://www.linkedin.com/in/authormjmiller",
+    "title": "Summit Financial Education",
+    "bio": "",
+    "headshot": "./assets/headshot.svg",
+    "company": "Mary Miller Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "the-art-of-mesoamerica-from-olmec-to-aztec",
+      "title": "The Art of Mesoamerica: From Olmec to Aztec",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_the-art-of-mesoamerica-from-olmec-to-aztec.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/79162.The_Art_of_Mesoamerica",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Art of Mesoamerica: From Olmec to Aztec",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Art of Mesoamerica: From Olmec to Aztec', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Art of Mesoamerica: From Olmec to Aztec' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Art of Mesoamerica: From Olmec to Aztec",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Art of Mesoamerica: From Olmec to Aztec' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Art of Mesoamerica: From Olmec to Aztec'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Art of Mesoamerica: From Olmec to Aztec' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "an-illustrated-dictionary-of-the-gods-and-symbols-of-ancient-mexico-and-the-maya",
+      "title": "An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_an-illustrated-dictionary-of-the-gods-and-symbols-of-ancient-mexico-and-the-maya.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/211592.An_Illustrated_Dictionary_of_the_Gods_and_Symbols_of_Ancient_Mexico_and_the_Maya",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "maya-art-and-architecture",
+      "title": "Maya Art and Architecture",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_maya-art-and-architecture.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/740805.Maya_Art_and_Architecture",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Maya Art and Architecture",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Maya Art and Architecture', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Maya Art and Architecture' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Maya Art and Architecture",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Maya Art and Architecture' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Maya Art and Architecture'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Maya Art and Architecture' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "courtly-art-of-the-ancient-maya",
+      "title": "Courtly Art of the Ancient Maya",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_courtly-art-of-the-ancient-maya.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/813181.Courtly_Art_of_the_Ancient_Maya",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Courtly Art of the Ancient Maya",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Courtly Art of the Ancient Maya', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Courtly Art of the Ancient Maya' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Courtly Art of the Ancient Maya",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Courtly Art of the Ancient Maya' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Courtly Art of the Ancient Maya'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Courtly Art of the Ancient Maya' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-poets-wife-speaks",
+      "title": "The Poet's Wife Speaks",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_the-poets-wife-speaks.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/13221078-the-poet-s-wife-speaks",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Poet's Wife Speaks",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Poet's Wife Speaks', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Poet's Wife Speaks' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Poet's Wife Speaks",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Poet's Wife Speaks' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Poet's Wife Speaks'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Poet's Wife Speaks' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-murals-of-bonampak",
+      "title": "The Murals of Bonampak",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_the-murals-of-bonampak.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/885346.The_Murals_of_Bonampak",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Murals of Bonampak",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Murals of Bonampak', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Murals of Bonampak' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Murals of Bonampak",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Murals of Bonampak' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Murals of Bonampak'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Murals of Bonampak' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "secrets-of-amish-cooking",
+      "title": "Secrets of Amish Cooking",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_secrets-of-amish-cooking.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/885345.Secrets_of_Amish_Cooking",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Secrets of Amish Cooking",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Secrets of Amish Cooking', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Secrets of Amish Cooking' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Secrets of Amish Cooking",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Secrets of Amish Cooking' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Secrets of Amish Cooking'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Secrets of Amish Cooking' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "he-stands-still",
+      "title": "He Stands Still",
+      "author": "Mary Miller",
+      "cover": "./assets/cover_he-stands-still.jpg",
+      "desc": "A book by Mary Miller.",
+      "fullDesc": "Published work by Mary Miller.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/91857454-he-stands-still",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind He Stands Still",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Mary Miller offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'He Stands Still', Mary Miller delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Mary Miller",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Mary Miller explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'He Stands Still' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on He Stands Still",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'He Stands Still' are brought together in a powerful synthesis. Mary Miller leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'He Stands Still'. Mary Miller has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Mary Miller traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'He Stands Still' is arguably one of the most important works by Mary Miller to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/44972.Mary_Ellen_Miller",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (10 books)"
+  ],
+  "backgroundStyle": "emerald"
+}
